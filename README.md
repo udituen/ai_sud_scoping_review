@@ -1,6 +1,6 @@
 # AI in Substance Use Disorder (SUD): Scoping Review
 
-This repository contains the protocol, screening workflow, and reproducible utilities for a scoping review of AI applications in substance use disorder (SUD) treatement continuum.
+This repository contains the protocol, screening workflow, and reproducible utilities for a scoping review of AI applications in substance use disorder (SUD) treatment continuum.
 
 ## Databases searched
 Embase, PubMed, PsycINFO, Scopus, ACM Digital Library, IEEE Xplore, Web of Science.
